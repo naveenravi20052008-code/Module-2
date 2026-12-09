@@ -4,13 +4,13 @@ This project demonstrates a simple Python program to generate **Pascal’s Trian
 
 ---
 
-## 🎯 Aim
+##  Aim
 
 To write a Python program that generates **Pascal's Triangle** using numbers. The number of rows is accepted from the user.
 
 ---
 
-## 🧠 Algorithm
+##  Algorithm
 
 1. Start the program.
 2. Input the number of rows from the user.
@@ -26,10 +26,24 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 
 ---
 
-## 🧪 Program
-Add Code Here
+##  Program
+import math
+
+rows = int(input("Enter the number of rows: "))
+
+for n in range(rows):
+    print(" " * (rows - n - 1), end="")
+
+    for k in range(n + 1):
+        value = math.factorial(n) // (
+            math.factorial(k) * math.factorial(n - k)
+        )
+        print(value, end=" ")
+
+    print()
 
 ## Sample Output
+<img width="323" height="267" alt="image" src="https://github.com/user-attachments/assets/162ddc8f-511e-46c9-9188-f5527f5cf1be" />
 
 ## Result
-
+The program generates Pascal’s Triangle for the number of rows entered by the user.

@@ -30,7 +30,8 @@ else:
     print("The number is not a palindrome.")
 
 ## Output
-![Uploading image.png…]()
+<img width="407" height="207" alt="image" src="https://github.com/user-attachments/assets/9e1e4341-73b2-4c3e-82f3-9865e7f99e20" />
+
 
 ## Result
 The program reverses the number using a while loop and checks whether the reversed number matches the original.
